@@ -1,0 +1,17 @@
+["seq",
+    ["set", "get_cube", ["func", ["n"], ["multiplication", ["get", "n"], ["multiplication", ["get", "n"], ["get", "n"]]]]],
+    ["set", "add_cubes", ["func", ["a", "b"], ["addition", ["call", "get_cube", ["get", "a"]], ["call", "get_cube", ["get", "b"]]]]],
+    ["call", "add_cubes", 2, 3],
+    ["set", "inc", ["func", ["x"], ["addition", ["get", "x"], 1]]],
+
+    ["set", "counter", 0],
+    ["does_until", [["set", "counter", ["call", "inc", ["get", "counter"]]]], ["greater_than", ["get", "counter"], 3]],
+    ["set", "a", [1, 2, 3]],
+    ["set", "sq_func", ["func", ["n"], ["multiplication", ["get", "n"], ["get", "n"]]]],
+    ["map", ["get", "a"], ["get", "sq_func"]],
+
+    ["set", "b", [1, 2, 3, 4]],
+    ["reduce", ["get", "b"], "addition"],
+
+    ["addition", ["division", ["subtraction", 10, 2], 2], ["power", ["multiplication", 2, 5], 2]]
+]

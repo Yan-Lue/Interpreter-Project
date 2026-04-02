@@ -1,0 +1,17 @@
+["seq",
+    ["print", "===Map Function==="],
+    ["set", "a", [1, 2, 3, 4]],
+    ["print", "Square all numbers in the array:", ["get", "a"]],
+    ["set", "sq_func", ["func", ["n"], ["multiplication", ["get", "n"], ["get", "n"]]]],
+    ["print", "Result:", ["map", ["get", "a"], ["get", "sq_func"]]],
+    ["print"],
+    ["print", "===Reduce Function==="],
+    ["set", "b", [1, 2, 3, 4]],
+    ["print", "Multiply all numbers in the array:", ["get", "b"]],
+    ["print", "Result:", ["reduce", ["get", "b"], "multiplication"]],
+    ["print"],
+    ["print", "===Filter Function==="],
+    ["set", "c", [6,9,100,8,90,10]],
+    ["print", "Remove all numbers greater than 10:", ["get", "c"]],
+    ["print", "Result:", ["filter", ["get", "c"], ["less_than_or_equal", 10]]]
+]
